@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Services & Departments | Yashraj Hospital Sikandrabad</title>
+    <meta name="description" content="Explore the comprehensive healthcare services provided by Yashraj Hospital including General Medicine, 24/7 Emergency Care, Pediatrics, General Surgery, Diagnostics, Gynecology, and Pharmacy.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- TOP BAR -->
+    <div class="header-top">
+        <div class="container">
+            <div class="top-info">
+                <span><i class="fa-solid fa-clock text-primary"></i> Open 24 Hours</span>
+                <a href="tel:09837482597"><i class="fa-solid fa-phone text-primary"></i> 098374 82597</a>
+                <span><i class="fa-solid fa-location-dot text-primary"></i> GT Rd, Sikandrabad, UP</span>
+            </div>
+            <div class="top-socials">
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAVIGATION NAVBAR -->
+    <nav class="main-nav" id="mainNav">
+        <div class="container">
+            <a href="index.html" class="logo" id="hospitalLogo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-house-medical"></i>
+                </div>
+                <span>Yashraj Hospital</span>
+            </a>
+            
+            <button class="hamburger" id="hamburger" aria-label="Toggle Navigation Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" id="navHome">Home</a></li>
+                <li><a href="about.html" id="navAbout">About Us</a></li>
+                <li><a href="services.html" class="active" id="navServices">Services</a></li>
+                <li><a href="doctors.html" id="navDoctors">Doctors</a></li>
+                <li><a href="contact.html" id="navContact">Contact</a></li>
+                <li class="nav-cta"><a href="contact.html" class="btn btn-primary" id="navBtnBook">Book Appointment</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- INNER BANNER -->
+    <section class="inner-hero" id="servicesHero">
+        <div class="container">
+            <h1 class="reveal reveal-up">Our Medical Departments</h1>
+            <div class="breadcrumbs reveal reveal-up" style="transition-delay: 0.1s;">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Services</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES FULL DETAIL GRID -->
+    <section class="services-full-section section-padding" id="servicesFullSection">
+        <div class="container">
+            <div class="text-center reveal reveal-up">
+                <span class="section-tag">What We Do</span>
+                <h2 class="section-title">Comprehensive Healthcare Services</h2>
+                <p class="section-desc">We offer specialized medical and surgical consultations backed by high-quality instrumentation, nursing, and 24/7 backup systems.</p>
+            </div>
+            
+            <div class="services-full-grid">
+                <!-- 1. General Medicine -->
+                <div class="service-card reveal reveal-up">
+                    <div class="service-card-img-wrapper">
+                        <img src="images/hero-bg.png" alt="General Medicine">
+                        <div class="service-card-icon-tag"><i class="fa-solid fa-stethoscope"></i></div>
+                    </div>
+                    <div class="service-card-body">
+                        <h3>General Medicine</h3>
+                        <p>Our general medicine physicians provide thorough diagnostic, therapeutic, and preventive care. We handle chronic illnesses like diabetes, hypertension, asthma, and viral fever screenings, helping you manage long-term health effectively.</p>
+                        <a href="contact.html" class="btn btn-secondary">Consult Now</a>
+                    </div>
+                </div>
+                
+                <!-- 2. Emergency & Trauma -->
+                <div class="service-card reveal reveal-up" style="transition-delay: 0.1s;">
+                    <div class="service-card-img-wrapper">
+                        <img src="images/hero-bg.png" alt="Emergency & Trauma">
+                        <div class="service-card-icon-tag" style="background-color: var(--accent-warm);"><i class="fa-solid fa-truck-medical"></i></div>
+                    </div>
+                    <div class="service-card-body">
+                        <h3>Emergency & Trauma</h3>
+                        <p>Fully equipped 24/7 emergency care department with a rapid-action clinical team. We manage road accident trauma, acute respiratory distress, severe infections, and coordinate seamless ICU transfers under medical supervision.</p>
+                        <a href="contact.html" class="btn btn-secondary">Get Support</a>
+                    </div>
+                </div>
+                
+                <!-- 3. Pediatrics & Neonatal Care -->
+                <div class="service-card reveal reveal-up" style="transition-delay: 0.2s;">
+                    <div class="service-card-img-wrapper">
+                        <img src="images/hero-bg.png" alt="Pediatrics & Neonatal Care">
+                        <div class="service-card-icon-tag"><i class="fa-solid fa-baby"></i></div>
+                    </div>
+                    <div class="service-card-body">
+                        <h3>Pediatrics & Neonatal Care</h3>
+                        <p>Dedicated medical team focusing on the health and development of babies, children, and adolescents. Services include pediatric outpatient consultations, child immunizations, growth monitoring, and pediatric nutrition guidance.</p>
+                        <a href="contact.html" class="btn btn-secondary">Consult Specialist</a>
+                    </div>
+                </div>
+                
+                <!-- 4. General Surgery & Laparoscopy -->
+                <div class="service-card reveal reveal-up">
+                    <div class="service-card-img-wrapper">
+                        <img src="images/hero-bg.png" alt="General & Laparoscopic Surgery">
+                        <div class="service-card-icon-tag"><i class="fa-solid fa-scalpel"></i></div>
+                    </div>
+                    <div class="service-card-body">
+                        <h3>General & Laparoscopic Surgery</h3>
+                        <p>Our experienced surgeons conduct diverse operative interventions. We specialize in minimally invasive laparoscopic surgeries (gallbladder, hernia, appendix), surgical wound treatments, and minor day-care operations.</p>
+                        <a href="contact.html" class="btn btn-secondary">Book Consultation</a>
+                    </div>
+                </div>
+                
+                <!-- 5. Obstetrics & Gynecology -->
+                <div class="service-card reveal reveal-up" style="transition-delay: 0.1s;">
+                    <div class="service-card-img-wrapper">
+                        <img src="images/hero-bg.png" alt="Gynecology & Obstetrics">
+                        <div class="service-card-icon-tag"><i class="fa-solid fa-venus"></i></div>
+                    </div>
+                    <div class="service-card-body">
+                        <h3>Obstetrics & Gynecology</h3>
+                        <p>Comprehensive health support for women across all stages of life. We offer prenatal counseling, regular checkups for expectant mothers, safe delivery accommodations, and management of gynecological issues with maximum confidentiality.</p>
+                        <a href="contact.html" class="btn btn-secondary">Schedule Visit</a>
+                    </div>
+                </div>
+                
+                <!-- 6. Orthopedics & Fracture Clinic -->
+                <div class="service-card reveal reveal-up" style="transition-delay: 0.2s;">
+                    <div class="service-card-img-wrapper">
+                        <img src="images/hero-bg.png" alt="Orthopedics">
+                        <div class="service-card-icon-tag"><i class="fa-solid fa-bone"></i></div>
+                    </div>
+                    <div class="service-card-body">
+                        <h3>Orthopedics & Fracture Clinic</h3>
+                        <p>Treatment for bone fractures, joint sprains, back pain, and arthritis. Our orthopedic specialists provide casting, splinting, joint injections, surgical counseling, and rehabilitation exercises for optimal mobility recovery.</p>
+                        <a href="contact.html" class="btn btn-secondary">Consult Ortho</a>
+                    </div>
+                </div>
+
+                <!-- 7. Diagnostics & Digital Imaging -->
+                <div class="service-card reveal reveal-up">
+                    <div class="service-card-img-wrapper">
+                        <img src="images/hero-bg.png" alt="Diagnostics & Digital Imaging">
+                        <div class="service-card-icon-tag"><i class="fa-solid fa-x-ray"></i></div>
+                    </div>
+                    <div class="service-card-body">
+                        <h3>Diagnostics & Digital Imaging</h3>
+                        <p>Our diagnostic wing covers digital radiography (X-Ray), ECGs, and rapid blood diagnostics. This allows our clinical team to make accurate diagnoses and initiate treatment plans swiftly.</p>
+                        <a href="contact.html" class="btn btn-secondary">Book Test</a>
+                    </div>
+                </div>
+                
+                <!-- 8. Cardiology Consultations -->
+                <div class="service-card reveal reveal-up" style="transition-delay: 0.1s;">
+                    <div class="service-card-img-wrapper">
+                        <img src="images/hero-bg.png" alt="Cardiology Support">
+                        <div class="service-card-icon-tag"><i class="fa-solid fa-heart-pulse"></i></div>
+                    </div>
+                    <div class="service-card-body">
+                        <h3>Cardiology Screenings</h3>
+                        <p>Preventive cardiac health monitoring, risk assessments, and blood pressure checks. We diagnose coronary risk profiles and work alongside patients to draft heart-healthy lifestyle modifications.</p>
+                        <a href="contact.html" class="btn btn-secondary">Check Heart</a>
+                    </div>
+                </div>
+                
+                <!-- 9. 24/7 Hospital Pharmacy -->
+                <div class="service-card reveal reveal-up" style="transition-delay: 0.2s;">
+                    <div class="service-card-img-wrapper">
+                        <img src="images/hero-bg.png" alt="Pharmacy">
+                        <div class="service-card-icon-tag"><i class="fa-solid fa-pills"></i></div>
+                    </div>
+                    <div class="service-card-body">
+                        <h3>24/7 Hospital Pharmacy</h3>
+                        <p>Located on-site for emergency and general medical purchases. We strictly stock certified, genuine medications, life-saving emergency injectables, vaccines, and daily rehabilitation health supplies.</p>
+                        <a href="tel:09837482597" class="btn btn-secondary"><i class="fa-solid fa-phone"></i> Call Chemist</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTAs FOR APPOINTMENT BOOKING -->
+    <section class="emergency-cta bg-accent-section" id="appointmentCTA">
+        <div class="container">
+            <div class="cta-box reveal reveal-up">
+                <div class="cta-content">
+                    <h2>Ready to Schedule Your Appointment?</h2>
+                    <p>Contact our reception desks to secure a consultation spot with our specialists or query availability slots.</p>
+                </div>
+                <div class="cta-actions">
+                    <a href="contact.html" class="btn btn-primary"><i class="fa-solid fa-calendar-days"></i> Online Booking Form</a>
+                    <div class="cta-phone">
+                        <div class="cta-phone-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div class="cta-phone-details">
+                            <span>Phone Consultation</span>
+                            <a href="tel:09837482597">098374 82597</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER SECTION -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Col 1: About Hospital -->
+                <div class="footer-col footer-col-about">
+                    <a href="index.html" class="logo">
+                        <div class="logo-icon"><i class="fa-solid fa-house-medical"></i></div>
+                        <span>Yashraj Hospital</span>
+                    </a>
+                    <p>Yashraj Hospital has been providing clinical excellence and trustworthy medical care for over 15 years. We serve patients in Sikandrabad and surrounding districts 24 hours a day.</p>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Col 2: Quick Links -->
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="doctors.html">Meet Doctors</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Col 3: Services -->
+                <div class="footer-col">
+                    <h3>Our Departments</h3>
+                    <ul class="footer-links">
+                        <li><a href="services.html">General Medicine</a></li>
+                        <li><a href="services.html">Emergency & Trauma</a></li>
+                        <li><a href="services.html">Pediatrics & Wellness</a></li>
+                        <li><a href="services.html">General Surgery</a></li>
+                        <li><a href="services.html">Lab Diagnostics</a></li>
+                        <li><a href="services.html">24/7 Pharmacy</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Col 4: Contact Info -->
+                <div class="footer-col">
+                    <h3>Contact Information</h3>
+                    <div class="footer-contact-info">
+                        <div class="footer-contact-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <p>Opp. Telephone Exchange, GT Rd, Sikandrabad, Uttar Pradesh 203205</p>
+                        </div>
+                        <div class="footer-contact-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <p>Call 24/7: <a href="tel:09837482597">098374 82597</a></p>
+                        </div>
+                        <div class="footer-contact-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <p><a href="mailto:info@yashrajhospital.com">info@yashrajhospital.com</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Bottom Footer bar -->
+            <div class="footer-bottom">
+                <p>&copy; 2026 Yashraj Hospital. All Rights Reserved. Built with care for Sikandrabad.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Vanilla JS Logic -->
+    <script src="js/script.js"></script>
+</body>
+</html>
